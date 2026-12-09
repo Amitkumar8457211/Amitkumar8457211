@@ -1,3 +1,64 @@
+# Hi, I'm Amit Kumar 👋
+ 
+### Full Stack Software Engineer | Next.js • Node.js • React.js • TypeScript
+ 
+📍 Hazaribagh, Jharkhand, India
+💼 Full Stack Developer
+🎓 M.Tech in Computer Science Engineering, SVIET Banur
+ 
+---
+ 
+## 👨‍💻 About Me
+ 
+I'm a full stack engineer with about 6 years of professional experience building SaaS platforms, content management systems and high-traffic web applications. I enjoy working across the stack, from React and Next.js frontends to Node.js backends, cloud services and third-party integrations.
+ 
+- 📰 worked on large **Network18** projects (Video CMS, Election platform) as an Altruist Technologies engineer
+- 🧩 Experienced in **micro-frontend architecture** with Webpack
+- 🤖 Currently exploring **Generative AI and LLM-powered applications** (LangChain, LangGraph, MCP, tool calling)
+ 
+---
+ 
+## 🛠️ Tech Stack
+ 
+**Languages**
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+ 
+**Frontend**
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat&logo=webpack&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat&logo=jquery&logoColor=white)
+ 
+**Backend**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
+ 
+**Databases**
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+ 
+**Cloud & Tools**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat&logo=google&logoColor=white)
+ 
+**AI (learning and exploring)**
+OpenAI SDK • LangChain • LangGraph • LangSmith • LangFuse • Tool Calling • MCP
+
 <!--
 **Amitkumar8457211/Amitkumar8457211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -11,7 +72,7 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+
 # Hi, I'm Amit Kumar 👋
  
 ### Full Stack Software Engineer | Next.js • Node.js • React.js • TypeScript
@@ -138,6 +199,7 @@ OpenAI SDK • LangChain • LangGraph • LangSmith • LangFuse • Tool Calli
 ---
  
 ## 📊 GitHub Stats
+-->
  
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Amitkumar8457211&show_icons=true&hide_border=true" alt="GitHub stats" />
