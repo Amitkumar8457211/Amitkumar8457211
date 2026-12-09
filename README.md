@@ -59,6 +59,36 @@ I'm a full stack engineer with about 6 years of professional experience building
 **AI (learning and exploring)**
 OpenAI SDK • LangChain • LangGraph • LangSmith • LangFuse • Tool Calling • MCP
 
+## 🚀 Other Projects
+ 
+| Project | Stack | Description |
+|---|---|---|
+| [FirstPost](https://www.firstpost.com/) | Node.js, Express.js | Admin CMS backend for a news website (Network18) |
+| [News18 Elections](https://www.news18.com/elections/) | Node.js, Express.js, Apps Script | Election results and exit poll backend in multiple languages |
+| [StoryBoard18](https://www.storyboard18.com/) | Next.js, Node.js, WordPress | News website (Network18) |
+| [Glow Networks](https://www.glownetworks.com/) | Next.js, Apps Script | Dynamic website with content managed via Google Sheets and Docs |
+| [Abuzz Oxfordcaps](https://oxfordcaps.liveabuzz.com/) | Angular | Hostel and hotel booking website (user and admin frontends) |
+ 
+---
+ 
+## 🏆 Achievements
+ 
+- 🥇 1st position, Dazzel Coding and Programmer's War, Aahvan 2019 (SVIET, Banur)
+- 🥉 3rd position, Web Development, Chandigarh Group of Colleges, Jhanjeri (2019)
+- 🎓 Scholarship in the 2nd semester of Engineering
+ 
+---
+ 
+## 📫 Connect with Me
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amit-kumar-ab7ba3171)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amitkumar8457211@gmail.com)
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/developer?id=Amit+kumar+07)
+ 
+---
+
+⭐ Thanks for visiting my profile!
+
 <!--
 **Amitkumar8457211/Amitkumar8457211** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -199,7 +229,7 @@ OpenAI SDK • LangChain • LangGraph • LangSmith • LangFuse • Tool Calli
 ---
  
 ## 📊 GitHub Stats
--->
+
  
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Amitkumar8457211&show_icons=true&hide_border=true" alt="GitHub stats" />
@@ -209,4 +239,5 @@ OpenAI SDK • LangChain • LangGraph • LangSmith • LangFuse • Tool Calli
 ---
  
 ⭐ Thanks for visiting my profile!
- 
+
+ -->
